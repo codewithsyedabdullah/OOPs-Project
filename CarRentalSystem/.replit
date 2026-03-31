@@ -1,0 +1,8 @@
+run = "bash replit_setup.sh && java -cp \"bin:mysql-connector-j-9.6.0.jar\" com.carrental.Main"
+language = "java"
+
+[packager]
+language = "java"
+
+[interpreter]
+command = ["java", "-cp", "bin:mysql-connector-j-9.6.0.jar", "com.carrental.Main"]
