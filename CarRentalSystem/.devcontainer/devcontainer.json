@@ -1,0 +1,17 @@
+{
+	"name": "Car Rental System Dev Environment",
+	"image": "mcr.microsoft.com/devcontainers/java:1-8-bullseye",
+	"features": {
+		"ghcr.io/devcontainers/features/mysql:1": {
+			"databaseName": "car_rental_system"
+		}
+	},
+	"postCreateCommand": "bash .devcontainer/setup.sh",
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"vscjava.vscode-java-pack"
+			]
+		}
+	}
+}
